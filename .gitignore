@@ -1,0 +1,9 @@
+# Binaries and executables
+main
+*.out
+*.exe
+*.o
+*.obj
+
+# OS metadata
+.DS_Store
